@@ -1,0 +1,107 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Esposito, Gianluca": {
+      "orcid": "0000-0002-9442-0254",
+      "affiliations": [
+        {
+          "name": "Nanyang Technological University"
+        }
+      ]
+    },
+    "Gabrieli, Giulio": {
+      "orcid": "0000-0002-9846-5767",
+      "affiliations": [
+        {
+          "name": "Nanyang Technological University"
+        }
+      ]
+    },
+    "Azhari, Atiqah": {
+      "orcid": "0000-0002-8809-5635",
+      "affiliations": [
+        {
+          "name": "Nanyang Technological University"
+        }
+      ]
+    },
+    "Bizzego, Andrea": {
+      "orcid": "0000-0002-1586-8350",
+      "affiliations": [
+        {
+          "name": "University of Trento"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.21979/n9/ctr0yx",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41598-019-47810-4",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.21979/N9/CTR0YX",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000997",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000997",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Replication Data for: Parenting Stress Undermines Mother-Child Brain-to-Brain Synchrony: A Hyperscanning Study",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "36.65 MB (58 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "This dataset contains fNIRS hyperscanning recordings from mother-child dyads, collected to examine how parenting stress relates to brain-to-brain synchrony. It is a BIDS-NIRS (SNIRF) conversion of a public data release. It includes 57 participants with raw continuous-wave intensity recordings acquired at 760 and 850 nm on a NIRx device.",
+  "methods_description": "fNIRS hyperscanning of mother-child dyads recorded with a NIRx system at 760 and 850 nm. Raw continuous-wave intensity data were converted from Homer .nirs files to SNIRF 1.1 without filtering, resampling, or rescaling.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "hyperscanning"
+    },
+    {
+      "term": "brain-to-brain synchrony"
+    },
+    {
+      "term": "parenting stress"
+    },
+    {
+      "term": "mother-child interaction"
+    },
+    {
+      "term": "Parenting",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D016487"
+    }
+  ],
+  "source_hash": "2c76ddf6586e787494b4748f494902d82ac58fcac0850ba1208680863fdeabea"
+}

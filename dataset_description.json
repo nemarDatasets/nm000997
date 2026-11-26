@@ -1,0 +1,36 @@
+{
+  "Name": "Replication Data for: Parenting Stress Undermines Mother-Child Brain-to-Brain Synchrony: A Hyperscanning Study",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-NC-4.0",
+  "Authors": [
+    "Esposito, Gianluca",
+    "Gabrieli, Giulio",
+    "Azhari, Atiqah",
+    "Bizzego, Andrea"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.21979/n9/ctr0yx",
+    "https://doi.org/10.1038/s41598-019-47810-4",
+    "https://doi.org/10.21979/N9/CTR0YX"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "1aa2bc08a5",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a NEMAR BIDS release"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.21979/n9/ctr0yx",
+      "URL": "https://doi.org/10.21979/N9/CTR0YX"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41598-019-47810-4).",
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "All methods were performed in accordance with the relevant guidelines and regulations and the study was approved by the Institutional Review Board of Nanyang Technological University. (europepmc:PMC6684640 (doi:10.1038/s41598-019-47810-4))"
+  ]
+}

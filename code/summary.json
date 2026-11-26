@@ -1,0 +1,12 @@
+{
+  "id": "dataverse_10_21979_n9_ctr0yx",
+  "cid": "dataverse:10.21979/n9/ctr0yx",
+  "format": "nirs",
+  "n_selected": 57,
+  "n_ok": 57,
+  "n_fail": 0,
+  "subjects": 57,
+  "hours": 3.458,
+  "rt_all": true,
+  "converter_commit": "1aa2bc08a5"
+}

@@ -1,4 +1,4 @@
-# Replication Data for: Parenting Stress Undermines Mother-Child Brain-to-Brain Synchrony: A Hyperscanning Study (fNIRS)
+# Replication Data for: Parenting Stress Undermines Mother-Child Brain-to-Brain Synchrony: A Hyperscanning Study
 
 NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
@@ -9,7 +9,7 @@ Synchrony refers to the coordinated interplay of behavioural and physiolog- ical
 
 ## Citation and contact
 
-Esposito, Gianluca, Gabrieli, Giulio, Azhari, Atiqah, Bizzego, Andrea. "Replication Data for: Parenting Stress Undermines Mother-Child Brain-to-Brain Synchrony: A Hyperscanning Study (fNIRS)". https://doi.org/10.21979/N9/CTR0YX. This deposit is a signal-identical BIDS conversion of that release.
+Esposito, Gianluca, Gabrieli, Giulio, Azhari, Atiqah, Bizzego, Andrea. "Replication Data for: Parenting Stress Undermines Mother-Child Brain-to-Brain Synchrony: A Hyperscanning Study". https://doi.org/10.21979/N9/CTR0YX. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 
@@ -22,9 +22,9 @@ Esposito, Gianluca, Gabrieli, Giulio, Azhari, Atiqah, Bizzego, Andrea. "Replicat
 - Associated paper: doi:10.1038/s41598-019-47810-4 (Parenting Stress Undermines Mother-Child Brain-to-Brain Synchrony: A Hyperscanning Study) [paper link (confirmed, repo;reverse;title)]
 
 
-## Licence and ethics status (2026-12-01)
+## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-NC-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-NC-4.0, matching the CC-BY-NC-4.0 license declared on DR-NTU record 10.21979/n9/ctr0yx.
 - Ethics approvals recorded in dataset_description.json: All methods were performed in accordance with the relevant guidelines and regulations and the study was approved by the Institutional Review Board of Nanyang Technological University. (europepmc:PMC6684640 (doi:10.1038/s41598-019-47810-4)).
 
 

@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Replication Data for: Parenting Stress Undermines Mother-Child Brain-to-Brain Synchrony: A Hyperscanning Study (fNIRS)",
+  "description": "This dataset contains fNIRS hyperscanning recordings from mother-child dyads, collected to examine how parenting stress relates to brain-to-brain synchrony. It is a BIDS-NIRS (SNIRF) conversion of the public DR-NTU data release, covering 57 participants and about 3.5 hours of raw continuous-wave recordings. The conversion is signal-identical to the source files.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at wavelengths of 760 and 850 nm and a sampling rate of 7.8125 Hz. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Esposito, Gianluca": {
       "orcid": "0000-0002-9442-0254",
@@ -35,52 +40,6 @@
       ]
     }
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.21979/n9/ctr0yx",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.1038/s41598-019-47810-4",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.21979/N9/CTR0YX",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm000997",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm000997",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "Replication Data for: Parenting Stress Undermines Mother-Child Brain-to-Brain Synchrony: A Hyperscanning Study",
-  "license": "CC-BY-NC-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "nirs"
-  ],
-  "resource_type_specific": "fNIRS Dataset",
-  "sizes": [
-    "36.65 MB (58 files)"
-  ],
-  "formats": [
-    ".json",
-    ".snirf",
-    ".tsv",
-    ".yml"
-  ],
-  "description": "This dataset contains fNIRS hyperscanning recordings from mother-child dyads, collected to examine how parenting stress relates to brain-to-brain synchrony. It is a BIDS-NIRS (SNIRF) conversion of a public data release. It includes 57 participants with raw continuous-wave intensity recordings acquired at 760 and 850 nm on a NIRx device.",
-  "methods_description": "fNIRS hyperscanning of mother-child dyads recorded with a NIRx system at 760 and 850 nm. Raw continuous-wave intensity data were converted from Homer .nirs files to SNIRF 1.1 without filtering, resampling, or rescaling.",
   "keywords": [
     {
       "term": "fNIRS"
@@ -103,5 +62,41 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D016487"
     }
   ],
-  "source_hash": "2c76ddf6586e787494b4748f494902d82ac58fcac0850ba1208680863fdeabea"
+  "related_identifiers": [
+    {
+      "identifier": "10.21979/n9/ctr0yx",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41598-019-47810-4",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000997",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000997",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "sizes": [
+    "36.65 MB (58 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "6678984c43cc46782fc690ebc7a666148545f9342931e4a33e1cb93c6d32c128"
 }

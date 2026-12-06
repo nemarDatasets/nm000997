@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Replication Data for: Parenting Stress Undermines Mother-Child Brain-to-Brain Synchrony: A Hyperscanning Study",
-  "description": "This dataset contains fNIRS hyperscanning recordings from mother-child dyads, collected to examine how parenting stress relates to brain-to-brain synchrony. It is a BIDS-NIRS (SNIRF) conversion of a public DR-NTU release. It covers 57 participants and about 3.5 hours of continuous-wave recordings at two wavelengths (760 and 850 nm).",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at 760 and 850 nm and a sampling rate of 7.8125 Hz. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling. The converted files were checked by re-reading them and reading them with MNE-Python.",
+  "description": "This dataset contains fNIRS hyperscanning recordings from mother-child dyads, collected to examine how parenting stress relates to brain-to-brain synchrony. It is a BIDS-NIRS (SNIRF) conversion of the public DR-NTU release, covering 57 participants and about 3.5 hours of recording. The conversion is signal-identical to the source raw continuous-wave intensity data.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at 760 and 850 nm and a sampling rate of 7.8125 Hz. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling. The source files carry no event markers.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -82,11 +82,6 @@
       "identifier": "https://nemar.org/dataset/nm000997",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.21979/N9/CTR0YX",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -99,9 +94,10 @@
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "6675bd31a2b06b9cfea9113352ba1a5838526edba75aa814ac6b3e30c62462eb"
+  "source_hash": "b16b4884897c3c905ba26ab515c332ff7fbd2b02670ef99ac02af2854cdb17f1"
 }
